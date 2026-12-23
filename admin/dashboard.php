@@ -7,7 +7,7 @@ include('db/sequre-site.php');
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SKC INFOTECH | DASHBOARD</title>
     <link rel="shortcut icon" href="../assets/img/favicon.png" type="image/x-icon">
     <!-- GLOBAL MAINLY STYLES-->
@@ -19,6 +19,7 @@ include('db/sequre-site.php');
     <!-- THEME STYLES-->
     <link href="dashboard-source/assets/css/main.min.css" rel="stylesheet" />
     <link href="dashboard-source/assets/css/dashboard.css" rel="stylesheet" />
+    <link href="css/admin-responsive.css" rel="stylesheet" />
     <!-- PAGE LEVEL STYLES-->
 </head>
 

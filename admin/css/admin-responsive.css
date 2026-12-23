@@ -1,0 +1,151 @@
+/* Additive responsive fixes for the admin dashboard. Desktop layout (>=1200px) untouched. */
+
+html, body{
+    overflow-x: hidden;
+}
+
+/* Header is 56px tall and fixed; start the sidebar right below it. */
+.page-sidebar{
+    margin-top: 56px;
+}
+body.fixed-navbar .page-sidebar{
+    top: 56px;
+    margin-top: 0;
+}
+
+.table-responsive{
+    -webkit-overflow-scrolling: touch;
+}
+.table-responsive > .table{
+    margin-bottom: 0;
+}
+.job-desc-col{
+    min-width: 320px;
+}
+
+@media(max-width:1199px){
+    .header-name h3{
+        font-size: 20px;
+    }
+    .content-wrapper{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media(max-width:991px){
+    /* Full-width content; sidebar becomes an off-canvas drawer with labels. */
+    body.sidebar-mini .content-wrapper,
+    .content-wrapper{
+        margin-left: 0 !important;
+    }
+    .header .page-brand,
+    body.sidebar-mini .header .page-brand{
+        width: 150px !important;
+    }
+    .header .page-brand .brand,
+    body.sidebar-mini .header .page-brand .brand{
+        display: -webkit-inline-flex !important;
+        display: inline-flex !important;
+    }
+    .header .page-brand .brand-mini,
+    body.sidebar-mini .header .page-brand .brand-mini{
+        display: none !important;
+    }
+    .page-sidebar,
+    body.sidebar-mini .page-sidebar{
+        position: fixed !important;
+        top: 56px !important;
+        bottom: 0;
+        left: -220px;
+        width: 220px !important;
+        margin-top: 0 !important;
+        z-index: 1003;
+        transition: left .2s ease-in-out;
+    }
+    body.sidebar-open .page-sidebar{
+        left: 0;
+    }
+    .side-menu > li > a > .nav-label,
+    body.sidebar-mini .side-menu > li > a > .nav-label{
+        display: block !important;
+        padding-left: 0;
+    }
+    .admin-block .admin-info,
+    body.sidebar-mini .admin-block .admin-info{
+        display: block !important;
+    }
+    .side-menu li .sidebar-item-icon,
+    body.sidebar-mini .side-menu li .sidebar-item-icon{
+        width: 30px;
+        text-align: left;
+        font-size: 16px;
+    }
+    body.sidebar-open .sidenav-backdrop.backdrop{
+        opacity: 1;
+        pointer-events: auto;
+        z-index: 1001;
+    }
+    .header .navbar-toolbar > li > a{
+        padding: 10px;
+    }
+    .header-name h3{
+        font-size: 18px;
+    }
+}
+
+@media(max-width:767px){
+    .header .page-brand{
+        width: 120px !important;
+        padding: 0 10px;
+        font-size: 16px;
+    }
+    .header-name h3{
+        font-size: 15px;
+    }
+    .dropdown-user > a > span{
+        display: none;
+    }
+    .dropdown-user > a > img{
+        margin-left: 0;
+    }
+    .content-wrapper{
+        min-height: 100vh;
+        padding-bottom: 40px;
+    }
+    .page-content{
+        padding-top: 12px;
+    }
+    .ibox-body{
+        padding: 12px;
+    }
+    .table-responsive > .table{
+        font-size: 12px;
+    }
+    .table > thead > tr > th,
+    .table > tbody > tr > td{
+        padding: 6px 8px;
+        white-space: nowrap;
+    }
+    .table > tbody > tr > td:not(.important-field):not(:last-child){
+        max-width: 220px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media(max-width:575px){
+    .header-name h3{
+        font-size: 13px;
+    }
+    .ibox-head{
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    .ibox-title{
+        font-size: 15px;
+    }
+    .btn{
+        white-space: nowrap;
+    }
+}

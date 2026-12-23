@@ -1,0 +1,26 @@
+# Agent instructions (local only)
+AGENTS.md
+
+# Logs / runtime errors
+*.log
+error_log
+admin/error_log
+admin/db/errors.txt
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Backups / temp files
+*.bak
+*.tmp
+*.old
+
+# Local environment
+.env

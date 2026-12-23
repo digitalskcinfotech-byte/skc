@@ -96,7 +96,7 @@
         </header>
         <!-- END HEADER-->
         <!-- START SIDEBAR-->
-        <nav class="page-sidebar" id="sidebar" style="background-color:#2379bd; position:fixed;">
+        <nav class="page-sidebar" id="sidebar" style="background-color:#2379bd;">
             <div id="sidebar-collapse">
                 <div class="admin-block d-flex">
                     <div>
@@ -127,3 +127,28 @@
             </div>
         </nav>
         <!-- END SIDEBAR-->
+        <script>
+        (function(){
+            var mq = window.matchMedia('(max-width: 991px)');
+            function sync(){
+                if(mq.matches){
+                    document.body.classList.remove('sidebar-mini');
+                } else {
+                    document.body.classList.remove('sidebar-open');
+                }
+            }
+            sync();
+            if(mq.addEventListener) mq.addEventListener('change', sync);
+            document.querySelector('.js-sidebar-toggler').addEventListener('click', function(e){
+                if(mq.matches){
+                    e.stopImmediatePropagation();
+                    document.body.classList.toggle('sidebar-open');
+                }
+            }, true);
+            document.querySelectorAll('.sidenav-backdrop').forEach(function(el){
+                el.addEventListener('click', function(){
+                    document.body.classList.remove('sidebar-open');
+                });
+            });
+        })();
+        </script>

@@ -67,6 +67,7 @@ if (isset($_POST['update'])) {
     <link href="dashboard-source/assets/css/main.min.css" rel="stylesheet" />
     <link href="dashboard-source/assets/css/main.css" rel="stylesheet" />
     <link href="dashboard-source/assets/css/dashboard.css" rel="stylesheet" />
+    <link href="css/admin-responsive.css" rel="stylesheet" />
     <style>
         .important-field {
             font-weight: bold;
@@ -223,6 +224,7 @@ if (isset($_POST['update'])) {
                                 </div>
                             </div>
                             <div class="ibox-body">
+                                <div class="table-responsive">
                                 <table class="table table-striped table-hover visitors-table">
                                     <thead>
                                         <tr>
@@ -231,7 +233,7 @@ if (isset($_POST['update'])) {
                                             <th>Location</th>
                                             <th>Job Type</th>
                                             <th>Experience</th>
-                                            <th width="400px">Description</th>
+                                            <th class="job-desc-col">Description</th>
                                             <th>Posted Date</th>
                                             <th>Status</th>
                                             <th>Action</th>
@@ -270,6 +272,7 @@ if (isset($_POST['update'])) {
                                         ?>
                                     </tbody>
                                 </table>
+                                </div>
                             </div>
                         </div>
                     </div>

@@ -37,6 +37,7 @@ if (isset($_POST['delete'])) {
     <link href="dashboard-source/assets/vendors/jvectormap/jquery-jvectormap-2.0.3.css" rel="stylesheet" />
     <link href="dashboard-source/assets/css/main.min.css" rel="stylesheet" />
     <link href="dashboard-source/assets/css/dashboard.css" rel="stylesheet" />
+    <link href="css/admin-responsive.css" rel="stylesheet" />
     <style>
         .important-field { font-weight: bold; }
         .visitors-table tbody tr td:last-child { display: flex; align-items: center; gap: 10px; }
@@ -89,6 +90,7 @@ if (isset($_POST['delete'])) {
                                         </div>';
                                 }
                                 ?>
+                                <div class="table-responsive">
                                 <table class="table table-striped table-hover visitors-table">
                                     <thead>
                                         <tr>
@@ -132,6 +134,7 @@ if (isset($_POST['delete'])) {
                                         ?>
                                     </tbody>
                                 </table>
+                                </div>
                             </div>
                         </div>
                     </div>
