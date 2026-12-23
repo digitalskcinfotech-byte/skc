@@ -1,0 +1,87 @@
+@media(max-width:1400px){
+    .navbar-brand img {
+        width:500px !important;
+    }
+
+}
+
+@media(max-width:1199px){
+    .banner-contents h3 {        
+        font-size: 33px !important;        
+    }
+
+   
+    .navbar-toggler{
+        background: var(--skybg) !important;
+    }
+   .ser-det {
+        height: auto !important
+   }
+}
+@media(max-width:991px){
+    .banner-contents h3 {        
+        font-size: 33px !important;    
+        text-align: center !important;    
+    }
+    .break{
+        display: none !important;
+    }
+    
+    .top_rt{
+        text-align: center;
+    } 
+    .top_lft{
+        text-align: center !important;
+    }
+    .top_lft a{
+        float: initial !important;        
+    }  
+    .mob{
+        display: block !important;
+    }
+    .desk{
+        display: none !important;
+    }
+}
+
+@media(max-width:768px){
+    .highlt {
+        font-size: 18px !important;
+    }
+    
+}
+
+@media(max-width:767px){
+    
+}
+
+@media(max-width:575px){
+    .navbar-brand {
+        font-size: 20px !important;
+    }
+}
+@media(max-width:480px){
+    .navbar-brand {
+        font-size: 16px !important;
+    }
+    .banner-contents h3 {
+        font-size: 26px !important;
+        
+    }
+    .highlt {       
+        text-align: center !important;
+        
+    }
+} 
+
+@media(max-width:375px){
+    .navbar-brand {
+        font-size: 15px !important;
+    }
+    .banner-contents h3 {
+        font-size: 22px !important;
+    }
+    .name {
+        font-size: 12px !important;
+    }
+}
