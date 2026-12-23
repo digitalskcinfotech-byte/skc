@@ -72,7 +72,7 @@
   </section>
     <!----------------nav--------------------------->    
     <section>
-      <nav class="navbar navbar-expand-xl p-0">
+      <nav class="navbar navbar-expand-lg p-0">
         <div class="container">
           <a class="navbar-brand" href="index.php"><img src="images/logo.gif" alt="image"></a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
@@ -338,14 +338,14 @@
             <p>Satisfied Clients</p>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 c0l-sm-12">
+        <div class="col-lg-4 col-md-6 col-sm-12">
           <div class="data-box">
             <i class="fas fa-history"></i>
             <h3>1997</h3>
             <p>Established in</p>
           </div>
         </div>
-        <div class="col-lg-4 col-md-6 c0l-sm-12">
+        <div class="col-lg-4 col-md-6 col-sm-12">
           <div class="data-box">
             <i class="far fa-folder"></i>
             <h3>2000+</h3>

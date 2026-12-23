@@ -54,7 +54,7 @@
   </section>
     <!----------------nav--------------------------->
     <section>      
-      <nav class="navbar navbar-expand-xl p-0">
+      <nav class="navbar navbar-expand-lg p-0">
         <div class="container">
           <a class="navbar-brand" href="index.php"><img src="images/logo.gif" alt="image"></a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
