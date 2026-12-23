@@ -133,7 +133,7 @@ include('admin/db/conn.php');
                 } else {
                     while ($row = mysqli_fetch_array($query)) {
                 ?>
-                    <div class="col-md-4">
+                    <div class="col-md-6 col-lg-4">
                         <div class="job-card">
                             <h3><?= htmlspecialchars($row['job_title']); ?></h3>
                             <p><strong>Location:</strong> <?= htmlspecialchars($row['location']); ?></p>

@@ -828,6 +828,32 @@ html, body{
     }
 }
 
+@media(min-width:768px) and (max-width:991px){
+    .navbar-brand img{
+        width: 400px !important;
+        max-width: 100%;
+        height: auto;
+    }
+    .desk{
+        display: block !important;
+    }
+    .mob{
+        display: none !important;
+    }
+    .bann-details{
+        top: 15%;
+    }
+    .about iframe{
+        width: 100%;
+        min-height: 360px;
+        border: 0;
+        display: block;
+    }
+    .media{
+        padding-top: 120px;
+    }
+}
+
 @media(max-width:1199px){
     .small-items{
         width: calc(100% - 30px);
